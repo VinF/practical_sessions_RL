@@ -12,7 +12,7 @@ $ git clone https://github.com/VinF/practical_sessions_RL.git
 $ cd practical_sessions_RL
 ```
 
-Create a virtual environment called 'venv' using Python (>=3.8) and activate it:
+Create a virtual environment called 'venv' using Python 3.11 to 3.14 (Python 3.15 is not supported yet by some packages) and activate it:
 
 On macOS / Linux:
 ```
