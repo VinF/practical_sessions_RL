@@ -5,7 +5,7 @@ autorom[accept-rom-license]
 jax
 jaxlib
 matplotlib
-pygame
+pygame-ce
 torch
 seaborn
 scikit-image
